@@ -1,0 +1,200 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.topbar {
+    width: 100%;
+    background-color: #000;
+}
+.topbar .element {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    margin: 0px 20px;
+    padding: 20px 0px;
+}
+.topbar .element .icon ul {
+    display: flex;
+    list-style: none;
+}
+.topbar .element .icon ul li {
+    margin-right: 10px;
+}
+.topbar .element .icon ul li a i{
+    color: #fff;
+    transition: .5s ease-in-out;
+}
+.topbar .element .icon ul li a i:hover {
+    color: #e5bf4a;
+    transform: rotateY(180deg);
+}
+.topbar .element .call a {
+    border: 1px solid #e5bf4a;
+    color: #e5bf4a;
+    padding: 10px 20px;
+    text-decoration: none;
+    transition: .5s ease-in-out;
+}
+.topbar .element .call a:hover {
+    background-color: #e5bf4a;
+    color: #fff;
+}
+.nav {
+    background-color: #000;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px 0px;
+}
+.nav ul {
+    display: flex;
+    list-style: none;
+    margin: auto;
+}
+.nav ul li {
+    margin-right: 20px;
+}
+.nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    position: relative;
+    /* transition: .3s ease-in */
+}
+.nav ul li a::before {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background-color: #e5bf4a;
+    margin-top: 30px;
+}
+.nav ul li a:hover {
+    color: #e5bf4a;
+}
+.nav ul li a:hover::before {
+    width: 100%;
+    transition: .3s ease-in;
+    height: 1px;
+}
+.nav .element{
+    display: flex;
+    align-items: center;
+    margin: auto;
+    width: 100%;
+    position: relative;
+}
+.nav .element .drop{
+    padding: 20px;
+    display: block ;
+    background-color: #fff;
+    position: absolute;
+    margin-top: 20px;
+    margin-left: -20px;
+    display: none;
+    z-index: 1;
+    transition: all0.3 ease-in ;
+}
+.nav .element .drop li a{
+    color: #000;
+    font-size: 12px;
+    text-transform: capitalize;
+}
+.nav .menu{
+    margin-right: 30px;
+    display: none;
+    position: absolute;
+    right: 0;
+    margin-top: -9px;
+}
+.nav .menu span{
+    color: #fff;
+    background: #000000c5;
+    padding: 10px;
+    border-radius: 10px;
+}
+.nav .blog:hover~.drop{
+    display:block
+}
+/* background section */
+.background{
+    width: 100%;   
+    height: 70vh;
+    position: relative;
+    background-size: cover;
+    background: url(../images/h1_hero1.jpg.webp);
+}
+.background .text{
+    color: #fff;
+    /* padding: 50px 80px; */
+    margin-left: 100px;
+    height: inherit;
+    position: absolute;
+    margin-top: 120px;
+}
+.background .text a{
+    background-color: #e5bf4a ;
+    color: #000 ;
+    text-decoration: none;
+    padding: 20px;
+    text-transform: uppercase;
+    margin-bottom: 30px;  
+}
+.background .text h1{
+    text-transform: capitalize;
+    margin-bottom: 30px;
+    font-size: 60px ;
+    font-weight: 700;
+}
+.background .text a:hover{
+    background-color: #000  ;
+    color: #e5bf4a ;
+    text-decoration: none;
+    padding: 20px 20px;
+    text-transform: uppercase;
+    margin-bottom: 30px;  
+    border: 1px dashed #e5bf4a;
+    transition: .3s ease-in;
+}
+
+
+
+
+/* Tablet View */
+
+@media screen and (max-width:1000px) {
+    .topbar .element .call{
+        display: none;
+    }
+    .nav{
+        background-color: #4c4c4c;
+        /* height: 10px; */
+    }
+    .nav .element .menu{
+        display: block;
+        /* top: 10px; */
+        color: #fff;
+    }
+    .nav .element ul{
+        display: none;
+        margin-left: 90px;
+    }
+    .nav .element ul.show{
+        display: block;
+    }
+
+}
+
+/* Mobile View */
+
+@media screen and (max-width:600px) {
+    .topbar .icon{
+        display: none;
+
+    }   
+    .about .element{
+        margin: 0px 30px;
+    } 
+}
+

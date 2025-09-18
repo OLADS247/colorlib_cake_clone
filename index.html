@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- <link rel="stylesheet" href="../"> -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <title>Proxy-cakes</title>
+</head>
+<body>
+    <div class="topbar">
+        <div class="element">
+            <div class="icon">
+                <ul>
+                    <li><a href=""><i class="fab fa-facebook"></i></a></li>
+                    <li><a href=""><i class="fab fa-instagram"></i></a></li>
+                    <li><a href=""><i class="fab fa-twitter"></i></a></li>
+                </ul>
+            </div>
+            <div class="logo">
+                <img src="images/logo.png (1).webp" alt="">
+            </div>
+            <div class="call">
+                <a href="tel:+"> Call Us: +234-9035893545</a>
+            </div> 
+        </div>
+        <div class="nav">
+            <div class="element">
+                <ul id="droplist">
+                    <li><a href="">home</a></li>
+                    <li><a href="">cakes</a></li>
+                    <li><a href="">about</a></li>
+                    <li><a class="blog">blogs
+                    <ul class="drop">
+                        <li><a href="">Blog</a></li>
+                        <li><a href="">Blog Details</a></li>
+                        <li><a href="">Elements</a></li>
+                    </ul>
+                    </a></li>
+                    <li><a href="">contact</a></li>
+                </ul>
+        <div class="menu"><span>menu <i class="fa fa-bars"></i></span></div>
+    </div>
+    </div>
+
+<!-- background section -->
+ <div class="background">
+    <div class="text">
+      <h1>Healthy Made  <br> Delicious Cakes</h1>
+      <a href="">order now</a>
+    </div>
+
+ </div>
+
+    </div>
+    <script src="js/jquery.js"></script>
+    <!-- <script>
+        $(document).ready(function(){
+            $('.menu').click(function(){
+                $('#droplist') .toggle('show')   
+            })
+        })
+    </script> -->
+    <script>
+        const menus = document.querySelector('.nav .menu') ;
+        const menu = document.querySelector('.nav .menu span i ') ;
+        const nav = document.querySelector('#droplist');
+
+        menus.addEventListener('click', function (){
+
+            if(menu.classList.contains("fa-bars"))
+            {
+                nav.style.display = "block" ;
+                menu.classList.replace("fa-bars", "fa-close") ;
+            }
+            else{
+                nav.style.display="none" ;
+                menu.classList.replace("fa-close", "fa-bars") ;
+            }
+        }
+    )
+    </script>
+</body>
+</html>
